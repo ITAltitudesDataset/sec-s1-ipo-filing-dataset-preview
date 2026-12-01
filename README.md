@@ -42,6 +42,7 @@ See [DATA_VISUALS.md](DATA_VISUALS.md) for interpretation notes. These charts su
 
 ## Reproducible demos
 
+- [Open the Jupyter Notebook](IPO_S1_Preview_Exploration.ipynb) — data loading, preview quality checks, charts, and sample filtering
 - [Data exploration and chart-generation demo](README_ML_DEMO.md)
 - [RAG-style retrieval demo](RAG_DEMO.md)
 

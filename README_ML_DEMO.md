@@ -16,6 +16,10 @@ This example analyzes the actual 50-row IPO filing preview and regenerates the c
 
 ![Industry-group distribution](ipo_industry_group_distribution.svg)
 
+## Jupyter Notebook
+
+For an interactive walkthrough, open [IPO_S1_Preview_Exploration.ipynb](IPO_S1_Preview_Exploration.ipynb) in GitHub, Jupyter, or Google Colab. It loads the public preview CSV and runs structural checks, summaries, and charts.
+
 ## Run it
 
 ```bash
