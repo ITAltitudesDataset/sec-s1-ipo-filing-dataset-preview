@@ -28,18 +28,27 @@ The Excel workbook contains a **START HERE** information sheet and a **50-Row Pr
 
 **Important distinction:** A Form S-1 filing record does not by itself prove that an IPO was completed. This is a historical research reference, not a live feed.
 
+## Preview visuals
+
+![Preview filing records by year](ipo_filings_by_year.svg)
+
+![Preview industry-group distribution](ipo_industry_group_distribution.svg)
+
+See [DATA_VISUALS.md](DATA_VISUALS.md) for interpretation notes. These charts summarize only the selected 50-row sample.
+
 ## Preview field guide
+
 See [DATA_DICTIONARY.md](DATA_DICTIONARY.md) for definitions of the five fields included in the downloadable preview.
 
-## Potential research applications
-- IPO registration and filing-trend research
-- Historical company and filing discovery
-- Capital-markets and financial research
-- Industry and market intelligence
-- Academic research and teaching
-- Data analytics, dashboards, and exploratory visualization
+## Reproducible demos
+
+- [Data exploration and chart-generation demo](README_ML_DEMO.md)
+- [RAG-style retrieval demo](RAG_DEMO.md)
+
+These demos run on the public 50-row sample only. The optional answer-generation step in the RAG example requires an OpenAI API key.
 
 ## Supporting documentation
+
 - [Dataset overview](DATASET_OVERVIEW.md)
 - [Data dictionary](DATA_DICTIONARY.md)
 - [Source, scope, and methodology](SOURCE_AND_METHODOLOGY.md)
@@ -47,11 +56,13 @@ See [DATA_DICTIONARY.md](DATA_DICTIONARY.md) for definitions of the five fields 
 - [Preview usage terms](PREVIEW_USAGE_TERMS.md)
 
 ## Full dataset
+
 [View the full SEC Form S-1 IPO Filing Dataset on Gumroad](https://italtitudes.gumroad.com/l/gwkqb)
 
 Check the product page for current contents, formats, availability, and price.
 
 ## Source and use notice
+
 The supplied workbook identifies SEC EDGAR filing indexes and company profile SIC fields as source inputs. This is an independently curated reference resource prepared by IT Altitudes Inc. IT Altitudes Inc. is not affiliated with, endorsed by, or acting on behalf of the U.S. Securities and Exchange Commission (SEC).
 
 Users should consult original SEC filings and independently verify information before making legal, financial, investment, compliance, or business decisions. This dataset is for research and informational purposes and is not investment, legal, tax, or compliance advice.
