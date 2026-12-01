@@ -28,17 +28,17 @@ The Excel workbook contains a **START HERE** information sheet and a **50-Row Pr
 
 **Important distinction:** A Form S-1 filing record does not by itself prove that an IPO was completed. This is a historical research reference, not a live feed.
 
-## Preview visuals
+## Preview screenshot
+
+![IPO preview screenshot](ipo_preview_screenshot.svg)
+
+## Preview charts
 
 ![Preview filing records by year](ipo_filings_by_year.svg)
 
 ![Preview industry-group distribution](ipo_industry_group_distribution.svg)
 
 See [DATA_VISUALS.md](DATA_VISUALS.md) for interpretation notes. These charts summarize only the selected 50-row sample.
-
-## Preview field guide
-
-See [DATA_DICTIONARY.md](DATA_DICTIONARY.md) for definitions of the five fields included in the downloadable preview.
 
 ## Reproducible demos
 

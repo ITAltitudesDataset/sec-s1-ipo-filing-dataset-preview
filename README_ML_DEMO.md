@@ -23,13 +23,13 @@ pip install -r requirements.txt
 python ipo_preview_charts.py
 ```
 
-The script reads `IPO_Dataset_50_Row_Buyer_Preview.csv` and creates two SVG charts plus two CSV summary tables.
+The script reads `IPO_Dataset_50_Row_Buyer_Preview.csv` and creates two SVG charts, two PNG charts, and two CSV summary tables.
 
 ## Files
 
 - `ipo_preview_charts.py` — reproducible chart-generation script
-- `ipo_filings_by_year.svg` — filing-year distribution in the sample
-- `ipo_industry_group_distribution.svg` — industry-group counts in the sample
+- `ipo_filings_by_year.svg` and `.png` — filing-year distribution in the sample
+- `ipo_industry_group_distribution.svg` and `.png` — industry-group counts in the sample
 - `ipo_preview_year_counts.csv` — annual preview counts
 - `ipo_preview_industry_counts.csv` — industry-group preview counts
 
