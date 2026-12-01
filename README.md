@@ -1,55 +1,66 @@
 # U.S. SEC Form S-1 IPO Filing Dataset (2010–2026)
 
-**5,000 curated U.S. SEC Form S-1 registration filing records | January 2010–October 2026**
+**5,000 curated filing records | January 2010–October 2026 | 50-row free preview**
 
-This repository introduces the **SEC Form S-1 IPO Filing Dataset** prepared by **IT Altitudes Inc.** It is intended as a reference resource for IPO research, financial analysis, market intelligence, and structured exploration of U.S. registration filings.
+Prepared by **IT Altitudes Inc.**, this reference dataset organizes U.S. SEC Form S-1 filing information for IPO research, financial analysis, company discovery, filing-trend analysis, and market intelligence.
 
-> **Preview status:** A 50-row buyer preview is planned for this repository. The preview data file is not yet present in this initial documentation commit. Please check the repository files for the current availability of downloadable sample data.
+## Free 50-row preview
+
+The preview includes 50 records in three formats:
+
+- [CSV preview](IPO_Dataset_50_Row_Buyer_Preview.csv)
+- [JSON preview](IPO_Dataset_50_Row_Buyer_Preview.json)
+- [Excel preview](IPO_Dataset_50_Row_Buyer_Preview.xlsx)
+
+The Excel workbook contains a **START HERE** sheet with preview notes and a **50-Row Preview** sheet with the sample records.
 
 ## Dataset at a glance
 
 | Item | Details |
 |---|---|
-| Dataset | U.S. SEC Form S-1 IPO Filing Dataset |
-| Curated record count | 5,000 |
+| Full dataset size | 5,000 filing records |
 | Coverage period | January 2010 – October 2026 |
-| Preview size | 50 rows |
-| Primary filing type | SEC Form S-1 registration filings |
+| Sample preview | 50 records |
+| Preview fields | Company Name, Filing Date, CIK, SEC Industry Group, Official SEC Filing Link |
+| Full-kit details | Accession numbers and SEC SIC codes/descriptions where available |
 | Publisher | IT Altitudes Inc. |
-| Intended use | Research, analysis, and market intelligence |
+| Full-kit advertised price | $159 USD (confirm current listing price before purchase) |
+
+**Important distinction:** A Form S-1 filing record does not by itself prove that an IPO was completed. The dataset is a historical research reference, not a live feed.
+
+## Preview field guide
+
+See [DATA_DICTIONARY.md](DATA_DICTIONARY.md) for definitions of the five fields included in the downloadable preview.
 
 ## Potential research applications
 
-- IPO activity and filing-trend research
-- Historical filing discovery and screening
-- Financial and capital-markets research
-- Industry and market intelligence workflows
-- Academic and policy research
+- IPO registration and filing-trend research
+- Historical company and filing discovery
+- Capital-markets and financial research
+- Industry and market intelligence
+- Academic research and teaching
 - Data analytics, dashboards, and exploratory visualization
 
-These are potential applications, not assurances that the dataset contains any particular field or financial measure. Consult the delivered data dictionary and validate the relevant fields before analysis.
+These are potential applications; the actual analyses possible depend on the fields supplied in the dataset.
 
-## Files and documentation
+## Supporting documentation
 
 - [Dataset overview](DATASET_OVERVIEW.md)
-- [Source, scope, and methodology notes](SOURCE_AND_METHODOLOGY.md)
+- [Data dictionary](DATA_DICTIONARY.md)
+- [Source, scope, and methodology](SOURCE_AND_METHODOLOGY.md)
 - [Data quality report](DATA_QUALITY_REPORT.md)
 - [Preview usage terms](PREVIEW_USAGE_TERMS.md)
 
-A field-level data dictionary should be supplied with the actual dataset schema. It is not included in this initial repository setup because the column names and definitions have not yet been verified from the source files.
+## Full dataset
 
-## Formats
+The full buyer kit is listed by IT Altitudes Inc. on Gumroad:
 
-The full buyer kit has been described as available in **Excel (.xlsx) and CSV (.csv)** formats. JSON was also discussed as an additional format. Confirm the exact files included in the purchased package before relying on a format being available.
+[View the full SEC Form S-1 IPO Filing Dataset](https://italtitudes.gumroad.com/l/gwkqb)
 
-## Important source and use notice
+Check the product page for current contents, formats, availability, and price.
 
-This is an independently curated reference resource published by IT Altitudes Inc. It is based on SEC Form S-1 filing materials. IT Altitudes Inc. is not affiliated with, endorsed by, or acting on behalf of the U.S. Securities and Exchange Commission (SEC).
+## Source and use notice
 
-SEC filing documents may contain information supplied by registrants. Users should consult the original SEC filings and independently verify information before making legal, financial, investment, compliance, or business decisions. This dataset is provided for research and informational purposes and is not investment, legal, tax, or compliance advice.
+This is an independently curated reference resource prepared by IT Altitudes Inc. using SEC EDGAR filing indexes and company profile SIC information as described in the accompanying workbook notes. IT Altitudes Inc. is not affiliated with, endorsed by, or acting on behalf of the U.S. Securities and Exchange Commission (SEC).
 
-Review [SOURCE_AND_METHODOLOGY.md](SOURCE_AND_METHODOLOGY.md) and [PREVIEW_USAGE_TERMS.md](PREVIEW_USAGE_TERMS.md) before use.
-
-## About IT Altitudes Inc.
-
-IT Altitudes Inc. develops curated reference datasets designed to support research, analytics, business intelligence, and data-driven decision-making.
+Users should consult original SEC filings and independently verify information before making legal, financial, investment, compliance, or business decisions. This dataset is provided for research and informational purposes and is not investment, legal, tax, or compliance advice.
