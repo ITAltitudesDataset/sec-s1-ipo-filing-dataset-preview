@@ -1,25 +1,14 @@
 # Preview Usage Terms
 
-This file describes the intended handling of the free sample published in this repository. It is not a substitute for legal advice or for any applicable rights and terms attached to source materials.
+This file describes the intended use of the 50-row sample published in this repository. It is not legal advice and does not replace any terms that may apply to source materials.
 
-## Permitted preview use
+## Preview purpose
+The supplied workbook states that the preview is intended to let buyers explore the data structure and sample SEC filing references before purchase.
 
-Unless a separate written agreement says otherwise, the 50-row sample is made available for personal evaluation, academic review, and internal assessment of whether the dataset is suitable for a potential purchase.
+## Restrictions on the curated preview
+Unless separately agreed in writing by IT Altitudes Inc., do not resell or redistribute the curated preview as an IT Altitudes product, or publish it as a competing standalone dataset.
 
-## Not permitted
+## Underlying SEC materials
+The underlying public SEC records remain independently accessible from SEC EDGAR. This preview is an independently curated compilation by IT Altitudes Inc.; it is not an SEC product or SEC-endorsed dataset.
 
-Do not:
-- resell, sublicense, or redistribute the preview as a standalone dataset;
-- publish a mirror or make the preview available as a competing download;
-- represent the preview or full dataset as an official SEC publication;
-- remove source attribution or disclaimers included with the files.
-
-## Source materials and independent verification
-
-The underlying SEC filing materials are public regulatory disclosures. This preview is an independently curated compilation by IT Altitudes Inc.; it is not an SEC product or an SEC-endorsed dataset. Users remain responsible for checking original filings and any applicable source terms before reuse.
-
-## No warranties
-
-The preview is provided for evaluation and informational purposes. IT Altitudes Inc. makes no representation that the sample is exhaustive, error-free, or suitable for a particular legal, financial, investment, or compliance decision. Verify material information against original SEC filings.
-
-For commercial licensing or questions about the full buyer kit, contact IT Altitudes Inc. through its official business channels.
+Users are responsible for reviewing original filings and verifying information before consequential use. The preview is provided for evaluation and research purposes without a warranty that it is exhaustive or error-free.

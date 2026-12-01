@@ -1,29 +1,21 @@
 # Dataset Overview
 
 ## Product
+**U.S. SEC Form S-1 IPO Filing Dataset (2010–2026)**  
+Prepared by **IT Altitudes Inc.**
 
-**U.S. SEC Form S-1 IPO Filing Dataset (2010–2026)**
+## Full dataset scope supplied with the preview workbook
+The accompanying workbook describes a curated reference dataset of **5,000 U.S. SEC Form S-1 filing records**, covering **January 2010 through October 2026**. The workbook states that the full kit includes accession numbers and SEC SIC codes and descriptions where available.
 
-Prepared and published by **IT Altitudes Inc.**
+## Free preview
+The preview contains 50 records in CSV, JSON, and Excel formats. Its five fields are Company Name, Filing Date, CIK, SEC Industry Group, and Official SEC Filing Link.
 
-## Confirmed scope
-
-| Attribute | Description |
-|---|---|
-| Record count | 5,000 curated records |
-| Time coverage | January 2010 – October 2026 |
-| Filing type | U.S. SEC Form S-1 registration filings |
-| Preview | 50-row buyer preview |
-| Intended audience | IPO researchers, financial analysts, market intelligence teams, consultants, and academic users |
+The Excel workbook contains a START HERE information sheet and a separate 50-Row Preview sheet.
 
 ## Intended applications
+The product materials identify IPO registration research, company discovery, filing-trend analysis, market intelligence, financial research, and teaching as useful applications.
 
-The dataset may support exploratory research into IPO filings, filing activity over time, capital-markets research, and financial or industry analysis. The actual analyses possible depend on the fields available in the delivered files.
+**Important:** A Form S-1 filing record is not evidence on its own that an IPO was completed. The dataset is described as a historical research reference, not a live feed.
 
-## Schema status
-
-A verified field list has not yet been added to this repository. Do not assume that a particular company identifier, filing date, industry code, offering amount, underwriter, or other field is present until the delivered file and its data dictionary have been inspected.
-
-## Package formats
-
-The product has been described as including Excel and CSV buyer-kit files. JSON has also been considered as an additional format. Confirm the delivered package contents for the current format availability.
+## Full product page
+[View the full dataset on Gumroad](https://italtitudes.gumroad.com/l/gwkqb). Check the listing for current price, package contents, and availability.

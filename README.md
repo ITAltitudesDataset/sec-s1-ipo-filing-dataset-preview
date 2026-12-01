@@ -6,13 +6,13 @@ Prepared by **IT Altitudes Inc.**, this reference dataset organizes U.S. SEC For
 
 ## Free 50-row preview
 
-The preview includes 50 records in three formats:
+Download the preview in three formats:
 
 - [CSV preview](IPO_Dataset_50_Row_Buyer_Preview.csv)
 - [JSON preview](IPO_Dataset_50_Row_Buyer_Preview.json)
 - [Excel preview](IPO_Dataset_50_Row_Buyer_Preview.xlsx)
 
-The Excel workbook contains a **START HERE** sheet with preview notes and a **50-Row Preview** sheet with the sample records.
+The Excel workbook contains a **START HERE** information sheet and a **50-Row Preview** data sheet.
 
 ## Dataset at a glance
 
@@ -22,18 +22,16 @@ The Excel workbook contains a **START HERE** sheet with preview notes and a **50
 | Coverage period | January 2010 – October 2026 |
 | Sample preview | 50 records |
 | Preview fields | Company Name, Filing Date, CIK, SEC Industry Group, Official SEC Filing Link |
-| Full-kit details | Accession numbers and SEC SIC codes/descriptions where available |
+| Full-kit additions | Accession numbers and SEC SIC codes/descriptions where available |
 | Publisher | IT Altitudes Inc. |
-| Full-kit advertised price | $159 USD (confirm current listing price before purchase) |
+| Full-kit listed price in supplied workbook | $159 USD; confirm current Gumroad listing |
 
-**Important distinction:** A Form S-1 filing record does not by itself prove that an IPO was completed. The dataset is a historical research reference, not a live feed.
+**Important distinction:** A Form S-1 filing record does not by itself prove that an IPO was completed. This is a historical research reference, not a live feed.
 
 ## Preview field guide
-
 See [DATA_DICTIONARY.md](DATA_DICTIONARY.md) for definitions of the five fields included in the downloadable preview.
 
 ## Potential research applications
-
 - IPO registration and filing-trend research
 - Historical company and filing discovery
 - Capital-markets and financial research
@@ -41,10 +39,7 @@ See [DATA_DICTIONARY.md](DATA_DICTIONARY.md) for definitions of the five fields 
 - Academic research and teaching
 - Data analytics, dashboards, and exploratory visualization
 
-These are potential applications; the actual analyses possible depend on the fields supplied in the dataset.
-
 ## Supporting documentation
-
 - [Dataset overview](DATASET_OVERVIEW.md)
 - [Data dictionary](DATA_DICTIONARY.md)
 - [Source, scope, and methodology](SOURCE_AND_METHODOLOGY.md)
@@ -52,15 +47,11 @@ These are potential applications; the actual analyses possible depend on the fie
 - [Preview usage terms](PREVIEW_USAGE_TERMS.md)
 
 ## Full dataset
-
-The full buyer kit is listed by IT Altitudes Inc. on Gumroad:
-
-[View the full SEC Form S-1 IPO Filing Dataset](https://italtitudes.gumroad.com/l/gwkqb)
+[View the full SEC Form S-1 IPO Filing Dataset on Gumroad](https://italtitudes.gumroad.com/l/gwkqb)
 
 Check the product page for current contents, formats, availability, and price.
 
 ## Source and use notice
+The supplied workbook identifies SEC EDGAR filing indexes and company profile SIC fields as source inputs. This is an independently curated reference resource prepared by IT Altitudes Inc. IT Altitudes Inc. is not affiliated with, endorsed by, or acting on behalf of the U.S. Securities and Exchange Commission (SEC).
 
-This is an independently curated reference resource prepared by IT Altitudes Inc. using SEC EDGAR filing indexes and company profile SIC information as described in the accompanying workbook notes. IT Altitudes Inc. is not affiliated with, endorsed by, or acting on behalf of the U.S. Securities and Exchange Commission (SEC).
-
-Users should consult original SEC filings and independently verify information before making legal, financial, investment, compliance, or business decisions. This dataset is provided for research and informational purposes and is not investment, legal, tax, or compliance advice.
+Users should consult original SEC filings and independently verify information before making legal, financial, investment, compliance, or business decisions. This dataset is for research and informational purposes and is not investment, legal, tax, or compliance advice.

@@ -1,37 +1,44 @@
-# Data Quality Report
+# Data Quality Report — 50-Row Preview
 
-## Report status
+## Scope
+This report covers only the supplied CSV, JSON, and Excel preview files. It does **not** validate the separate 5,000-record full dataset.
 
-**Documentation status: preliminary.** This report records the dataset scope supplied by IT Altitudes Inc.; it is not a completed statistical validation report.
+## Preview validation results
 
-## Published dataset parameters
+| Check | Result |
+|---|---:|
+| Data rows | 50 |
+| Columns | 5 |
+| Blank cells in CSV preview | 0 |
+| Duplicate CIK values | 0 |
+| Duplicate company names | 0 |
+| Duplicate complete rows | 0 |
+| Filing dates parsing successfully | 50 of 50 |
+| SEC links beginning with https://www.sec.gov/ | 50 of 50 |
+| CIK values represented as 10-character strings | 50 of 50 |
+| CSV and JSON rows match exactly | Yes |
+| Excel 50-Row Preview matches CSV rows | Yes |
 
-| Check | Current documented value | Status |
-|---|---:|---|
-| Curated record count | 5,000 | Publisher-supplied |
-| Coverage period | January 2010 – October 2026 | Publisher-supplied |
-| Preview size | 50 rows | Publisher-supplied |
-| Field-level completeness | Not provided | Pending validation |
-| Duplicate-record rate | Not provided | Pending validation |
-| Date validity checks | Not provided | Pending validation |
-| SEC accession / filing identifier uniqueness | Not provided | Pending validation |
-| Source-record reconciliation | Not provided | Pending validation |
+**Sample filing-date span:** 2010-12-30 to 2026-10-23.
 
-## What this report does and does not establish
+## Industry-group counts in the sample
 
-The record count and date range above are product specifications. They should not be interpreted as evidence that every record has been independently reconciled to an original SEC filing, that every field is complete, or that the dataset contains no duplicates or errors.
+| SEC Industry Group | Records |
+|---|---:|
+| Services | 19 |
+| Manufacturing | 13 |
+| Finance, Insurance & Real Estate | 6 |
+| Retail Trade | 5 |
+| Mining | 3 |
+| Agriculture | 2 |
+| Wholesale Trade | 1 |
+| Transportation & Utilities | 1 |
+| **Total** | **50** |
 
-No percentages, pass rates, or error counts are stated because a dataset file and reproducible validation results have not yet been provided for this report.
+## Limitations
+These checks establish basic structural completeness and cross-format consistency for this 50-row sample only. They do not confirm that every SEC URL remains live, that each industry assignment is correct against the original filing, or that the full 5,000-record dataset is free of missing values, duplicates, or errors.
 
-## Recommended validation before release
+The workbook states that 4,784 of 5,000 full-kit records (95.68%) have SEC SIC classifications. That is a publisher-supplied full-kit note, not independently recalculated in this preview validation.
 
-When the final dataset files are available, document and run at least:
-1. Total row count and column count by file.
-2. Duplicate checks using a stable filing identifier, where available.
-3. Missing-value counts and percentages for every field.
-4. Date parsing and coverage-boundary checks.
-5. Identifier format checks and invalid-value counts.
-6. Cross-format row and value consistency checks (Excel, CSV, and JSON, if supplied).
-7. A sample of records checked against original SEC filing records.
-
-Update this report with actual measured results, date of execution, and the validation method. Do not mark checks as passed until results have been produced.
+## Validation date
+2026-12-01
