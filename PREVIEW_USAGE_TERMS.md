@@ -1,6 +1,6 @@
 # Preview Usage Terms
 
-This file describes the intended use of the 50-row sample published in this repository. It is not legal advice and does not replace any terms that may apply to source materials.
+This file summarizes the intended use of the 50-row sample published in this repository. See [LICENSE.md](LICENSE.md) for the publisher-issued preview license. This summary is not legal advice and does not replace any terms that may apply to source materials.
 
 ## Preview purpose
 The supplied workbook states that the preview is intended to let buyers explore the data structure and sample SEC filing references before purchase.

@@ -53,6 +53,7 @@ These demos run on the public 50-row sample only. The optional answer-generation
 - [Data dictionary](DATA_DICTIONARY.md)
 - [Source, scope, and methodology](SOURCE_AND_METHODOLOGY.md)
 - [Data quality report](DATA_QUALITY_REPORT.md)
+- [License](LICENSE.md)
 - [Preview usage terms](PREVIEW_USAGE_TERMS.md)
 
 ## Full dataset
